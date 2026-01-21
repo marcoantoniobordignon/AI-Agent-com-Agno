@@ -1,0 +1,7 @@
+agno
+fastapi>=0.100,<1.0
+pydantic>=2.7,<3.0
+uvicorn
+python-dotenv
+faiss-cpu
+
